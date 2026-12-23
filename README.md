@@ -5,5 +5,6 @@ towards POSIX compliance.
 
 ## Developments
 
-Shell load-up shall be done as an iterative loop.
-Configuration file system to be developed
+- Shell loads as an iterative loop.
+- Configuration logic to be created.
+- Read buffer is developed using elementary stdio blocks.
