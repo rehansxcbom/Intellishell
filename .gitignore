@@ -22,8 +22,12 @@
 *.la
 *.lo
 
-# Shared objects (inc. Windows DLLs)
-*.dll
+# System Metadata
+**/.DS_Store
+.DS_Store
+
+
+# Shared objects
 *.so
 *.so.*
 *.dylib
