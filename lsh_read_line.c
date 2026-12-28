@@ -1,6 +1,6 @@
+#define LSH_RL_BUFSIZE 1024
 #include <stdio.h>
 #include <stdlib.h>
-#define LSH_RL_BUFSIZE 1024
 char *lsh_read_line(void) {
   int bufsize = LSH_RL_BUFSIZE;
   int position = 0;
@@ -15,7 +15,7 @@ char *lsh_read_line(void) {
   while (1) {
     // Read a character
     c = getchar();
-
+    printf("var = %d\n", c);
     // If we hit End of Input, replace it with a null character and return.
     if (c == EOF || c == '\n') {
       buffer[position] = '\0';
