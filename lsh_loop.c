@@ -1,5 +1,10 @@
+#include "lsh_execute.c"
+#include "lsh_read_line.c"
+#include "lsh_split_line.c"
+
 #include <stdio.h>
 #include <stdlib.h>
+
 void lsh_loop(void) {
   char *line;
   char **args;
