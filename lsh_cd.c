@@ -1,3 +1,5 @@
+#include "lsh_num_builtins.h"
+
 #include <stdio.h>
 #include <unistd.h>
 

@@ -25,7 +25,11 @@
 # System Metadata
 **/.DS_Store
 .DS_Store
+*.swp
+*~
 
+# Local shell history (if stored in repo during testing)
+.intellishell_history
 
 # Shared objects
 *.so
@@ -54,3 +58,11 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Compiled binaries and build directory
+/intellishell
+/main
+/a.out
+/build/
+*.o
+*.d

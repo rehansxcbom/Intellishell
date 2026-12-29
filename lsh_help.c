@@ -1,4 +1,5 @@
-#include "lsh_num_builtins.c"
+#include "lsh_help.h"
+#include "lsh_num_builtins.h"
 
 #include <stdio.h>
 

@@ -1,6 +1,8 @@
 #define LSH_TOK_BUFSIZE 64
 #define LSH_TOK_DELIM " \t\r\n\a"
 
+#include "lsh_split_line.h"
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

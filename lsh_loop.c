@@ -1,6 +1,7 @@
-#include "lsh_execute.c"
-#include "lsh_read_line.c"
-#include "lsh_split_line.c"
+#include "lsh_loop.h"
+#include "lsh_execute.h"
+#include "lsh_read_line.h"
+#include "lsh_split_line.h"
 
 #include <stdio.h>
 #include <stdlib.h>
